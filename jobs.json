@@ -1,1 +1,53 @@
-[]
+[
+  {
+    "url": "https://bioclinica.ro/compania/cariere/biolog-chimist-biochimist",
+    "title": "Biolog/Chimist/Biochimist",
+    "company": "BIOCLINICA SA",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T22:08:20.078Z",
+    "status": "scraped",
+    "tags": [
+      "biochimie",
+      "chimie generală"
+    ],
+    "matchPercentage": 90,
+    "reason": "Rolul de biolog/chimist/biochimist vizează exact analizele de laborator biochimice și chimice, la nivel de început de carieră."
+  },
+  {
+    "url": "https://bioclinica.ro/compania/cariere/biolog-chimist-biochimist-timisoara",
+    "title": "Biolog/Chimist/Biochimist",
+    "company": "BIOCLINICA SA",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T22:08:20.078Z",
+    "status": "scraped",
+    "tags": [
+      "biochimie",
+      "chimie generală"
+    ],
+    "matchPercentage": 90,
+    "reason": "Aceeași poziție din laboratorul Bioclinica corespunde competențelor de chimie și biochimie, fără restricție de experiență."
+  },
+  {
+    "url": "https://bioclinica.ro/compania/cariere/biolog",
+    "title": "Biolog",
+    "company": "BIOCLINICA SA",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-11-29T22:08:20.078Z",
+    "status": "scraped",
+    "tags": [
+      "microscopie",
+      "biochimie"
+    ],
+    "matchPercentage": 85,
+    "reason": "Poziția de biolog într-un laborator de analize medicale folosește direct competențele de microscopie și analiză biologică, fără cerințe de senioritate."
+  }
+]
