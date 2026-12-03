@@ -1,23 +1,5 @@
 [
   {
-    "url": "https://www.medlife.ro/cariere/job-apply/9936",
-    "title": "Biolog - Imunologie - Laborator Grivita",
-    "company": "MED LIFE SA",
-    "location": [
-      "Bucuresti",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-11-30T18:30:16.186Z",
-    "status": "scraped",
-    "tags": [
-      "reactii biochimice",
-      "analiza biologica"
-    ],
-    "matchPercentage": 88,
-    "reason": "Biolog in laborator de imunologie, potrivire directa cu analiza biologica si reactiile biochimice."
-  },
-  {
     "url": "https://www.medlife.ro/cariere/job-apply/9190",
     "title": "Biolog, biochimist - Laborator Spitalul de Pediatrie",
     "company": "MED LIFE SA",
@@ -26,14 +8,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-30T18:30:16.186Z",
+    "date": "2026-12-02T01:22:29.757Z",
     "status": "scraped",
     "tags": [
-      "reactii biochimice",
-      "analiza biologica"
+      "Biochimie",
+      "Laborator"
     ],
-    "matchPercentage": 88,
-    "reason": "Biolog/biochimist in laborator spitalicesc, aplica direct competentele de biochimie si analiza biologica."
+    "matchPercentage": 90,
+    "reason": "Rol de biolog/biochimist în laborator, potrivit direct competențelor de biochimie și analiză de laborator."
   },
   {
     "url": "https://bioclinica.ro/compania/cariere/biolog-chimist-biochimist",
@@ -46,11 +28,11 @@
     "date": "2026-11-29T22:08:20.078Z",
     "status": "scraped",
     "tags": [
-      "reactii biochimice",
-      "analiza biologica"
+      "Biochimie",
+      "Chimie"
     ],
-    "matchPercentage": 87,
-    "reason": "Biolog/chimist/biochimist in laborator, potrivire directa cu biochimia si analiza probelor."
+    "matchPercentage": 88,
+    "reason": "Rol de biolog/chimist/biochimist în laborator, aliniat competențelor de chimie și biochimie."
   },
   {
     "url": "https://bioclinica.ro/compania/cariere/biolog-chimist-biochimist-timisoara",
@@ -63,29 +45,29 @@
     "date": "2026-11-29T22:08:20.078Z",
     "status": "scraped",
     "tags": [
-      "reactii biochimice",
-      "analiza biologica"
+      "Biochimie",
+      "Chimie"
     ],
-    "matchPercentage": 87,
-    "reason": "Biolog/chimist/biochimist in laborator, potrivire directa cu biochimia si analiza probelor."
+    "matchPercentage": 88,
+    "reason": "Rol de biolog/chimist/biochimist în laborator, aliniat competențelor de chimie și biochimie."
   },
   {
-    "url": "https://www.medlife.ro/cariere/job-apply/14233",
-    "title": "Biolog",
+    "url": "https://www.medlife.ro/cariere/job-apply/9936",
+    "title": "Biolog - Imunologie - Laborator Grivita",
     "company": "MED LIFE SA",
     "location": [
       "Bucuresti",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-11-30T18:30:16.186Z",
+    "date": "2026-12-02T01:22:29.757Z",
     "status": "scraped",
     "tags": [
-      "analiza biologica",
-      "microscopie optica"
+      "Laborator",
+      "Biologie celulară"
     ],
     "matchPercentage": 85,
-    "reason": "Pozitie de biolog intr-un laborator medical, cu sarcini directe de analiza a probelor biologice."
+    "reason": "Poziție de biolog în laborator de imunologie, direct relevantă pentru competențele de laborator biologic."
   },
   {
     "url": "https://bioclinica.ro/compania/cariere/biolog",
@@ -98,10 +80,28 @@
     "date": "2026-11-29T22:08:20.078Z",
     "status": "scraped",
     "tags": [
-      "analiza biologica",
-      "microscopie optica"
+      "Laborator",
+      "Analiză biologică"
     ],
-    "matchPercentage": 84,
-    "reason": "Post de biolog in laboratoare de analize, relevant pentru competentele de laborator biologic."
+    "matchPercentage": 80,
+    "reason": "Rol de biolog în laborator de analize, relevant pentru competențele de laborator; nivelul nu este specificat."
+  },
+  {
+    "url": "https://www.medlife.ro/cariere/job-apply/14233",
+    "title": "Biolog",
+    "company": "MED LIFE SA",
+    "location": [
+      "Bucuresti",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-02T01:22:29.757Z",
+    "status": "scraped",
+    "tags": [
+      "Laborator",
+      "Biochimie"
+    ],
+    "matchPercentage": 78,
+    "reason": "Rol de biolog în laborator medical, aliniat competențelor de laborator; nivelul nu este specificat."
   }
 ]
