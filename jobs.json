@@ -1,23 +1,5 @@
 [
   {
-    "url": "https://www.medlife.ro/cariere/job-apply/9190",
-    "title": "Biolog, biochimist - Laborator Spitalul de Pediatrie",
-    "company": "MED LIFE SA",
-    "location": [
-      "Bucuresti",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-02T01:22:29.757Z",
-    "status": "scraped",
-    "tags": [
-      "Biochimie",
-      "Laborator"
-    ],
-    "matchPercentage": 90,
-    "reason": "Rol de biolog/biochimist în laborator, potrivit direct competențelor de biochimie și analiză de laborator."
-  },
-  {
     "url": "https://bioclinica.ro/compania/cariere/biolog-chimist-biochimist",
     "title": "Biolog/Chimist/Biochimist",
     "company": "BIOCLINICA SA",
@@ -25,14 +7,14 @@
       "România"
     ],
     "salary": null,
-    "date": "2026-11-29T22:08:20.078Z",
+    "date": "2026-12-03T17:59:31.848Z",
     "status": "scraped",
     "tags": [
-      "Biochimie",
-      "Chimie"
+      "biochimie",
+      "laborator"
     ],
-    "matchPercentage": 88,
-    "reason": "Rol de biolog/chimist/biochimist în laborator, aliniat competențelor de chimie și biochimie."
+    "matchPercentage": 90,
+    "reason": "Poziție de biolog/biochimist/chimist în laborator, aliniată direct cu pregătirea în analize biologice și chimice."
   },
   {
     "url": "https://bioclinica.ro/compania/cariere/biolog-chimist-biochimist-timisoara",
@@ -42,32 +24,14 @@
       "România"
     ],
     "salary": null,
-    "date": "2026-11-29T22:08:20.078Z",
+    "date": "2026-12-03T17:59:31.848Z",
     "status": "scraped",
     "tags": [
-      "Biochimie",
-      "Chimie"
+      "biochimie",
+      "laborator"
     ],
-    "matchPercentage": 88,
-    "reason": "Rol de biolog/chimist/biochimist în laborator, aliniat competențelor de chimie și biochimie."
-  },
-  {
-    "url": "https://www.medlife.ro/cariere/job-apply/9936",
-    "title": "Biolog - Imunologie - Laborator Grivita",
-    "company": "MED LIFE SA",
-    "location": [
-      "Bucuresti",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-02T01:22:29.757Z",
-    "status": "scraped",
-    "tags": [
-      "Laborator",
-      "Biologie celulară"
-    ],
-    "matchPercentage": 85,
-    "reason": "Poziție de biolog în laborator de imunologie, direct relevantă pentru competențele de laborator biologic."
+    "matchPercentage": 90,
+    "reason": "Poziție de biolog/biochimist/chimist în laborator, aliniată direct cu pregătirea în analize biologice și chimice."
   },
   {
     "url": "https://bioclinica.ro/compania/cariere/biolog",
@@ -77,31 +41,30 @@
       "România"
     ],
     "salary": null,
-    "date": "2026-11-29T22:08:20.078Z",
+    "date": "2026-12-03T17:59:31.848Z",
     "status": "scraped",
     "tags": [
-      "Laborator",
-      "Analiză biologică"
+      "laborator",
+      "microscopie"
     ],
-    "matchPercentage": 80,
-    "reason": "Rol de biolog în laborator de analize, relevant pentru competențele de laborator; nivelul nu este specificat."
+    "matchPercentage": 88,
+    "reason": "Rol de biolog în laborator de analize, potrivit competențelor de laborator și nivelului de intrare."
   },
   {
-    "url": "https://www.medlife.ro/cariere/job-apply/14233",
-    "title": "Biolog",
-    "company": "MED LIFE SA",
+    "url": "https://cariere.carmistin.ro/jobs/analist-calitate-laborant-craiova",
+    "title": "Analist Calitate / Laborant",
+    "company": "CARMISTIN AGRI S.R.L.",
     "location": [
-      "Bucuresti",
-      "Romania"
+      "România"
     ],
     "salary": null,
-    "date": "2026-12-02T01:22:29.757Z",
+    "date": "2026-12-03T17:59:32.014Z",
     "status": "scraped",
     "tags": [
-      "Laborator",
-      "Biochimie"
+      "lucru în laborator",
+      "biochimie"
     ],
-    "matchPercentage": 78,
-    "reason": "Rol de biolog în laborator medical, aliniat competențelor de laborator; nivelul nu este specificat."
+    "matchPercentage": 68,
+    "reason": "Sarcinile implică analize fizico-chimice și microbiologice de laborator, folosind competențele tale de laborator și interpretare a rezultatelor."
   }
 ]
