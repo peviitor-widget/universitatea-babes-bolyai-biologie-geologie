@@ -1,5 +1,59 @@
 [
   {
+    "url": "https://www.synevo.ro/cariere/biolog-biochimist-oradea-synevo/",
+    "title": "Biolog/ Biochimist/ Chimist",
+    "company": "SYNEVO ROMANIA SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-04T14:19:41.919Z",
+    "status": "scraped",
+    "tags": [
+      "analiză chimică",
+      "analiză biochimică"
+    ],
+    "matchPercentage": 86,
+    "reason": "Poziție de biolog/biochimist/chimist pentru debutanți în departamentul de chimie, potrivită nivelului și domeniului."
+  },
+  {
+    "url": "https://www.medlife.ro/cariere/job-apply/9190",
+    "title": "Biolog, biochimist - Laborator Spitalul de Pediatrie",
+    "company": "MED LIFE SA",
+    "location": [
+      "Bucuresti",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-04T14:24:08.736Z",
+    "status": "scraped",
+    "tags": [
+      "analiză biochimică",
+      "analiză biologică"
+    ],
+    "matchPercentage": 85,
+    "reason": "Post de biolog/biochimist în laborator spitalicesc, valorificând competențele biochimice și de analiză biologică."
+  },
+  {
+    "url": "https://www.medlife.ro/cariere/job-apply/9936",
+    "title": "Biolog - Imunologie - Laborator Grivita",
+    "company": "MED LIFE SA",
+    "location": [
+      "Bucuresti",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-04T14:24:08.736Z",
+    "status": "scraped",
+    "tags": [
+      "analiză biologică",
+      "microscopie optică"
+    ],
+    "matchPercentage": 84,
+    "reason": "Biolog în laborator de imunologie, activitate de laborator biologic direct relevantă și de nivel debutant."
+  },
+  {
     "url": "https://bioclinica.ro/compania/cariere/biolog-chimist-biochimist",
     "title": "Biolog/Chimist/Biochimist",
     "company": "BIOCLINICA SA",
@@ -10,28 +64,47 @@
     "date": "2026-12-03T17:59:31.848Z",
     "status": "scraped",
     "tags": [
-      "biochimie",
-      "laborator"
+      "analiză chimică",
+      "analiză biologică"
     ],
-    "matchPercentage": 90,
-    "reason": "Poziție de biolog/biochimist/chimist în laborator, aliniată direct cu pregătirea în analize biologice și chimice."
+    "matchPercentage": 84,
+    "reason": "Biolog/biochimist/chimist în laborator, folosind direct competențele de analiză biologică și chimică."
   },
   {
-    "url": "https://bioclinica.ro/compania/cariere/biolog-chimist-biochimist-timisoara",
-    "title": "Biolog/Chimist/Biochimist",
-    "company": "BIOCLINICA SA",
+    "url": "https://www.medlife.ro/cariere/job-apply/14233",
+    "title": "Biolog",
+    "company": "MED LIFE SA",
     "location": [
-      "România"
+      "Bucuresti",
+      "Romania"
     ],
     "salary": null,
-    "date": "2026-12-03T17:59:31.848Z",
+    "date": "2026-12-04T14:24:08.736Z",
     "status": "scraped",
     "tags": [
-      "biochimie",
-      "laborator"
+      "analiză biologică",
+      "microscopie optică"
     ],
-    "matchPercentage": 90,
-    "reason": "Poziție de biolog/biochimist/chimist în laborator, aliniată direct cu pregătirea în analize biologice și chimice."
+    "matchPercentage": 82,
+    "reason": "Post de biolog într-un laborator medical, folosind direct competențele de analiză biologică, la nivel de entry-level."
+  },
+  {
+    "url": "https://www.synevo.ro/cariere/biolog-biochimist-microbiologie/",
+    "title": "Biolog/ Biochimist: dep. Microbiologie",
+    "company": "SYNEVO ROMANIA SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-04T14:19:41.919Z",
+    "status": "scraped",
+    "tags": [
+      "analiză biologică",
+      "microscopie optică"
+    ],
+    "matchPercentage": 82,
+    "reason": "Biolog/biochimist în departamentul de microbiologie, activitate de laborator relevantă pentru competențele tehnice."
   },
   {
     "url": "https://bioclinica.ro/compania/cariere/biolog",
@@ -44,11 +117,11 @@
     "date": "2026-12-03T17:59:31.848Z",
     "status": "scraped",
     "tags": [
-      "laborator",
-      "microscopie"
+      "analiză biologică",
+      "microscopie optică"
     ],
-    "matchPercentage": 88,
-    "reason": "Rol de biolog în laborator de analize, potrivit competențelor de laborator și nivelului de intrare."
+    "matchPercentage": 82,
+    "reason": "Post de biolog în laboratoarele Bioclinica, cu activitate directă de analiză biologică de laborator."
   },
   {
     "url": "https://cariere.carmistin.ro/jobs/analist-calitate-laborant-craiova",
@@ -61,10 +134,27 @@
     "date": "2026-12-03T17:59:32.014Z",
     "status": "scraped",
     "tags": [
-      "lucru în laborator",
+      "analize laborator",
       "biochimie"
     ],
-    "matchPercentage": 68,
-    "reason": "Sarcinile implică analize fizico-chimice și microbiologice de laborator, folosind competențele tale de laborator și interpretare a rezultatelor."
+    "matchPercentage": 78,
+    "reason": "Laborant care realizează și interpretează analize fizico-chimice și microbiologice, folosind direct competențele de laborator."
+  },
+  {
+    "url": "https://bioclinica.ro/compania/cariere/asistent-medical-de-laborator-tehnician-de-laborator-clinic-timisoara",
+    "title": "Asistent medical de laborator/Tehnician de laborator clinic",
+    "company": "BIOCLINICA SA",
+    "location": [
+      "România"
+    ],
+    "salary": null,
+    "date": "2026-12-03T17:59:31.848Z",
+    "status": "scraped",
+    "tags": [
+      "instrumente laborator",
+      "biochimie"
+    ],
+    "matchPercentage": 63,
+    "reason": "Varianta de tehnician de laborator clinic implica analize biologice/biochimice si instrumente de laborator, potrivire partiala cu competentele tale."
   }
 ]
