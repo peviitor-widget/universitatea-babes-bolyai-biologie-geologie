@@ -1,5 +1,23 @@
 [
   {
+    "url": "https://www.medlife.ro/cariere/job-apply/14233",
+    "title": "Biolog",
+    "company": "MED LIFE SA",
+    "location": [
+      "Bucuresti",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-05T15:16:55.579Z",
+    "status": "scraped",
+    "tags": [
+      "microscopie optică",
+      "analiză citologică"
+    ],
+    "matchPercentage": 90,
+    "reason": "Post de biolog intr-un laborator medical, foloseste direct competentele de microscopie si analiza probelor biologice, nivel entry/junior."
+  },
+  {
     "url": "https://www.synevo.ro/cariere/biolog-biochimist-oradea-synevo/",
     "title": "Biolog/ Biochimist/ Chimist",
     "company": "SYNEVO ROMANIA SRL",
@@ -8,32 +26,32 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-04T14:19:41.919Z",
+    "date": "2026-12-05T15:12:28.756Z",
     "status": "scraped",
     "tags": [
-      "analiză chimică",
-      "analiză biochimică"
+      "reacții biochimice",
+      "instrumente laborator"
     ],
-    "matchPercentage": 86,
-    "reason": "Poziție de biolog/biochimist/chimist pentru debutanți în departamentul de chimie, potrivită nivelului și domeniului."
+    "matchPercentage": 90,
+    "reason": "Post explicit pentru biologi/biochimisti/chimisti debutanti in departamentul de chimie, potrivire directa de domeniu si nivel."
   },
   {
-    "url": "https://www.medlife.ro/cariere/job-apply/9190",
-    "title": "Biolog, biochimist - Laborator Spitalul de Pediatrie",
-    "company": "MED LIFE SA",
+    "url": "https://www.synevo.ro/cariere/asistent-medical-generalist-dep-anatomie-patologica/",
+    "title": "Asistent medical de laborator",
+    "company": "SYNEVO ROMANIA SRL",
     "location": [
-      "Bucuresti",
+      "București",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-04T14:24:08.736Z",
+    "date": "2026-12-05T15:12:28.756Z",
     "status": "scraped",
     "tags": [
-      "analiză biochimică",
-      "analiză biologică"
+      "histologie",
+      "microscopie"
     ],
-    "matchPercentage": 85,
-    "reason": "Post de biolog/biochimist în laborator spitalicesc, valorificând competențele biochimice și de analiză biologică."
+    "matchPercentage": 88,
+    "reason": "Asistent medical de laborator (Anatomie Patologica/Histopatologie) intr-un laborator de referinta, potrivit pentru competente de microscopie, histologie si lucru in laborator biologic."
   },
   {
     "url": "https://www.medlife.ro/cariere/job-apply/9936",
@@ -44,49 +62,32 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-04T14:24:08.736Z",
+    "date": "2026-12-05T15:16:55.579Z",
     "status": "scraped",
     "tags": [
-      "analiză biologică",
-      "microscopie optică"
+      "microscopie optică",
+      "analiză citologică"
     ],
-    "matchPercentage": 84,
-    "reason": "Biolog în laborator de imunologie, activitate de laborator biologic direct relevantă și de nivel debutant."
+    "matchPercentage": 85,
+    "reason": "Biolog in laborator de imunologie, aplica analiza citologica si microscopia pe probe biologice, nivel potrivit."
   },
   {
-    "url": "https://bioclinica.ro/compania/cariere/biolog-chimist-biochimist",
-    "title": "Biolog/Chimist/Biochimist",
-    "company": "BIOCLINICA SA",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:31.848Z",
-    "status": "scraped",
-    "tags": [
-      "analiză chimică",
-      "analiză biologică"
-    ],
-    "matchPercentage": 84,
-    "reason": "Biolog/biochimist/chimist în laborator, folosind direct competențele de analiză biologică și chimică."
-  },
-  {
-    "url": "https://www.medlife.ro/cariere/job-apply/14233",
-    "title": "Biolog",
+    "url": "https://www.medlife.ro/cariere/job-apply/9190",
+    "title": "Biolog, biochimist - Laborator Spitalul de Pediatrie",
     "company": "MED LIFE SA",
     "location": [
       "Bucuresti",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-04T14:24:08.736Z",
+    "date": "2026-12-05T15:16:55.579Z",
     "status": "scraped",
     "tags": [
-      "analiză biologică",
+      "reacții biochimice",
       "microscopie optică"
     ],
-    "matchPercentage": 82,
-    "reason": "Post de biolog într-un laborator medical, folosind direct competențele de analiză biologică, la nivel de entry-level."
+    "matchPercentage": 85,
+    "reason": "Biolog/biochimist in laborator de spital, foloseste direct competentele biochimice si de analiza a probelor."
   },
   {
     "url": "https://www.synevo.ro/cariere/biolog-biochimist-microbiologie/",
@@ -97,64 +98,31 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-04T14:19:41.919Z",
+    "date": "2026-12-05T15:12:28.756Z",
     "status": "scraped",
     "tags": [
-      "analiză biologică",
-      "microscopie optică"
+      "microscopie optică",
+      "instrumente laborator"
     ],
-    "matchPercentage": 82,
-    "reason": "Biolog/biochimist în departamentul de microbiologie, activitate de laborator relevantă pentru competențele tehnice."
+    "matchPercentage": 85,
+    "reason": "Biolog/biochimist in microbiologie, foloseste competente de laborator si microscopie, nivel entry acceptabil."
   },
   {
-    "url": "https://bioclinica.ro/compania/cariere/biolog",
-    "title": "Biolog",
-    "company": "BIOCLINICA SA",
+    "url": "https://www.synevo.ro/cariere/asistent-medical-generalist-recoltare-probe/",
+    "title": "Asistent medical generalist: recoltare probe",
+    "company": "SYNEVO ROMANIA SRL",
     "location": [
-      "România"
+      "București",
+      "Romania"
     ],
     "salary": null,
-    "date": "2026-12-03T17:59:31.848Z",
+    "date": "2026-12-05T15:12:28.756Z",
     "status": "scraped",
     "tags": [
-      "analiză biologică",
-      "microscopie optică"
+      "recoltare probe",
+      "laborator"
     ],
-    "matchPercentage": 82,
-    "reason": "Post de biolog în laboratoarele Bioclinica, cu activitate directă de analiză biologică de laborator."
-  },
-  {
-    "url": "https://cariere.carmistin.ro/jobs/analist-calitate-laborant-craiova",
-    "title": "Analist Calitate / Laborant",
-    "company": "CARMISTIN AGRI S.R.L.",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:32.014Z",
-    "status": "scraped",
-    "tags": [
-      "analize laborator",
-      "biochimie"
-    ],
-    "matchPercentage": 78,
-    "reason": "Laborant care realizează și interpretează analize fizico-chimice și microbiologice, folosind direct competențele de laborator."
-  },
-  {
-    "url": "https://bioclinica.ro/compania/cariere/asistent-medical-de-laborator-tehnician-de-laborator-clinic-timisoara",
-    "title": "Asistent medical de laborator/Tehnician de laborator clinic",
-    "company": "BIOCLINICA SA",
-    "location": [
-      "România"
-    ],
-    "salary": null,
-    "date": "2026-12-03T17:59:31.848Z",
-    "status": "scraped",
-    "tags": [
-      "instrumente laborator",
-      "biochimie"
-    ],
-    "matchPercentage": 63,
-    "reason": "Varianta de tehnician de laborator clinic implica analize biologice/biochimice si instrumente de laborator, potrivire partiala cu competentele tale."
+    "matchPercentage": 85,
+    "reason": "Asistent medical generalist – recoltare probe biologice intr-un laborator medical, foloseste direct lucrul in laborator si tehnici de prelucrare/prelevare biologica."
   }
 ]
