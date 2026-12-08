@@ -1,92 +1,38 @@
 [
   {
-    "url": "https://www.synevo.ro/cariere/biolog-biochimist-oradea-synevo/",
-    "title": "Biolog/ Biochimist/ Chimist",
+    "url": "https://www.synevo.ro/cariere/asistent-medical-generalist-dep-anatomie-patologica/",
+    "title": "Asistent medical de laborator",
     "company": "SYNEVO ROMANIA SRL",
     "location": [
       "București",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-06T15:14:44.674Z",
+    "date": "2026-12-07T18:26:30.646Z",
     "status": "scraped",
     "tags": [
-      "biochimie",
-      "laborator chimie"
-    ],
-    "matchPercentage": 95,
-    "reason": "Poziție de biolog/biochimist/chimist în chimie, explicit deschisă și debutanților; potrivire directă."
-  },
-  {
-    "url": "https://www.medlife.ro/cariere/job-apply/9190",
-    "title": "Biolog, biochimist - Laborator Spitalul de Pediatrie",
-    "company": "MED LIFE SA",
-    "location": [
-      "Bucuresti",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-06T15:19:17.432Z",
-    "status": "scraped",
-    "tags": [
-      "biochimie",
+      "histologie",
       "microscopie optică"
     ],
-    "matchPercentage": 92,
-    "reason": "Rol de biolog/biochimist în laborator spitalicesc, potrivire directă cu biochimia și analiza de laborator."
+    "matchPercentage": 82,
+    "reason": "Rolul de laborator în histopatologie se potrivește direct cu histologia și microscopia, deși poate solicita calificare de asistent medical de laborator."
   },
   {
-    "url": "https://www.synevo.ro/cariere/biolog-biochimist-microbiologie/",
-    "title": "Biolog/ Biochimist: dep. Microbiologie",
+    "url": "https://www.synevo.ro/cariere/asistent-medical-generalist-recoltare-probe/",
+    "title": "Asistent medical generalist: recoltare probe",
     "company": "SYNEVO ROMANIA SRL",
     "location": [
       "București",
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-06T15:14:44.674Z",
+    "date": "2026-12-07T18:26:30.646Z",
     "status": "scraped",
     "tags": [
-      "microscopie optică",
-      "analiză citologică"
+      "colectare probe biologice",
+      "lucru în laborator"
     ],
-    "matchPercentage": 92,
-    "reason": "Rol de biolog/biochimist în departamentul de microbiologie, potrivire directă cu analiza biologică de laborator."
-  },
-  {
-    "url": "https://www.medlife.ro/cariere/job-apply/9936",
-    "title": "Biolog - Imunologie - Laborator Grivita",
-    "company": "MED LIFE SA",
-    "location": [
-      "Bucuresti",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-06T15:19:17.432Z",
-    "status": "scraped",
-    "tags": [
-      "microscopie optică",
-      "analiză citologică"
-    ],
-    "matchPercentage": 90,
-    "reason": "Post de biolog în laborator de imunologie, potrivire directă cu competențele de analiză biologică de laborator."
-  },
-  {
-    "url": "https://www.medlife.ro/cariere/job-apply/14233",
-    "title": "Biolog",
-    "company": "MED LIFE SA",
-    "location": [
-      "Bucuresti",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-06T15:19:17.432Z",
-    "status": "scraped",
-    "tags": [
-      "microscopie optică",
-      "analiză citologică"
-    ],
-    "matchPercentage": 75,
-    "reason": "Rol de biolog în rețea medicală, relevant domeniului, dar nivelul și sarcinile nu sunt detaliate."
+    "matchPercentage": 72,
+    "reason": "Recoltarea probelor biologice folosește direct competențe de colectare a materialului biologic, dar rolul este medical și poate necesita calificare specifică."
   }
 ]
