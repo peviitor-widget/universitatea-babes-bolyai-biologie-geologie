@@ -1,5 +1,95 @@
 [
   {
+    "url": "https://www.synevo.ro/cariere/biolog-biochimist-oradea-synevo/",
+    "title": "Biolog/ Biochimist/ Chimist",
+    "company": "SYNEVO ROMANIA SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-08T17:39:36.847Z",
+    "status": "scraped",
+    "tags": [
+      "laborator chimie",
+      "reacții biochimice"
+    ],
+    "matchPercentage": 84,
+    "reason": "Post de biolog/biochimist/chimist pentru debutanti in departamentul de chimie, aliniat cu competentele de laborator chimic si biochimic."
+  },
+  {
+    "url": "https://www.medlife.ro/cariere/job-apply/9936",
+    "title": "Biolog - Imunologie - Laborator Grivita",
+    "company": "MED LIFE SA",
+    "location": [
+      "Bucuresti",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-08T17:44:32.562Z",
+    "status": "scraped",
+    "tags": [
+      "reacții biochimice",
+      "microscopie optică"
+    ],
+    "matchPercentage": 82,
+    "reason": "Biolog in laboratorul de imunologie, cu aplicare directa a tehnicilor de laborator biologic si interpretare a reactiilor biochimice."
+  },
+  {
+    "url": "https://www.medlife.ro/cariere/job-apply/9190",
+    "title": "Biolog, biochimist - Laborator Spitalul de Pediatrie",
+    "company": "MED LIFE SA",
+    "location": [
+      "Bucuresti",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-08T17:44:32.562Z",
+    "status": "scraped",
+    "tags": [
+      "reacții biochimice",
+      "analiză citologică"
+    ],
+    "matchPercentage": 82,
+    "reason": "Post de biolog/biochimist in laborator spitalicesc, potrivit competentelor de analiza biochimica si citologica."
+  },
+  {
+    "url": "https://www.synevo.ro/cariere/biolog-biochimist-microbiologie/",
+    "title": "Biolog/ Biochimist: dep. Microbiologie",
+    "company": "SYNEVO ROMANIA SRL",
+    "location": [
+      "București",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-08T17:39:36.847Z",
+    "status": "scraped",
+    "tags": [
+      "microscopie optică",
+      "analiză citologică"
+    ],
+    "matchPercentage": 82,
+    "reason": "Biolog/biochimist in departamentul de microbiologie, cu lucru de laborator si microscopie pentru analiza probelor."
+  },
+  {
+    "url": "https://www.medlife.ro/cariere/job-apply/14233",
+    "title": "Biolog",
+    "company": "MED LIFE SA",
+    "location": [
+      "Bucuresti",
+      "Romania"
+    ],
+    "salary": null,
+    "date": "2026-12-08T17:44:32.562Z",
+    "status": "scraped",
+    "tags": [
+      "microscopie optică",
+      "analiză citologică"
+    ],
+    "matchPercentage": 80,
+    "reason": "Post de biolog intr-un laborator medical, unde analiza probelor biologice si microscopia sunt activitati de baza."
+  },
+  {
     "url": "https://www.synevo.ro/cariere/asistent-medical-generalist-dep-anatomie-patologica/",
     "title": "Asistent medical de laborator",
     "company": "SYNEVO ROMANIA SRL",
@@ -8,31 +98,13 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-07T18:26:30.646Z",
+    "date": "2026-12-08T17:39:36.847Z",
     "status": "scraped",
     "tags": [
       "histologie",
       "microscopie optică"
     ],
-    "matchPercentage": 82,
-    "reason": "Rolul de laborator în histopatologie se potrivește direct cu histologia și microscopia, deși poate solicita calificare de asistent medical de laborator."
-  },
-  {
-    "url": "https://www.synevo.ro/cariere/asistent-medical-generalist-recoltare-probe/",
-    "title": "Asistent medical generalist: recoltare probe",
-    "company": "SYNEVO ROMANIA SRL",
-    "location": [
-      "București",
-      "Romania"
-    ],
-    "salary": null,
-    "date": "2026-12-07T18:26:30.646Z",
-    "status": "scraped",
-    "tags": [
-      "colectare probe biologice",
-      "lucru în laborator"
-    ],
-    "matchPercentage": 72,
-    "reason": "Recoltarea probelor biologice folosește direct competențe de colectare a materialului biologic, dar rolul este medical și poate necesita calificare specifică."
+    "matchPercentage": 78,
+    "reason": "Rol în laborator de histopatologie care se potrivește direct cu competențele de histologie și microscopie, deși poate necesita calificare medicală specifică."
   }
 ]
