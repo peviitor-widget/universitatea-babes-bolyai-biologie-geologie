@@ -8,14 +8,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-09T19:57:30.270Z",
+    "date": "2026-12-10T21:57:22.239Z",
     "status": "scraped",
     "tags": [
       "biochimie",
-      "chimie"
+      "analiză biologică"
     ],
     "matchPercentage": 95,
-    "reason": "Post de biolog/biochimist/chimist (inclusiv debutanți) în departament de chimie, foarte potrivit nivelului și competențelor."
+    "reason": "Poziție pentru biologi/biochimiști/chimiști inclusiv debutanți, potrivire directă de domeniu și nivel."
   },
   {
     "url": "https://www.medlife.ro/cariere/job-apply/9190",
@@ -26,14 +26,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-09T20:02:47.600Z",
+    "date": "2026-12-10T22:00:51.165Z",
     "status": "scraped",
     "tags": [
       "biochimie",
-      "laborator"
+      "analiză citologică"
     ],
-    "matchPercentage": 92,
-    "reason": "Rol de biolog/biochimist în laborator de pediatrie, potrivit pentru biochimie și analize de laborator."
+    "matchPercentage": 90,
+    "reason": "Rol de biolog/biochimist în laborator de pediatrie, potrivire directă cu competențele de laborator și biochimie."
   },
   {
     "url": "https://www.medlife.ro/cariere/job-apply/9936",
@@ -44,14 +44,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-09T20:02:47.600Z",
+    "date": "2026-12-10T22:00:51.165Z",
     "status": "scraped",
     "tags": [
       "analiză biologică",
-      "laborator"
+      "biochimie"
     ],
-    "matchPercentage": 90,
-    "reason": "Poziție de biolog în imunologie de laborator, relevantă pentru analize biologice și tehnici de laborator."
+    "matchPercentage": 85,
+    "reason": "Poziție de biolog în laborator de imunologie, relevantă direct pentru analiza biologică și biochimică."
   },
   {
     "url": "https://www.synevo.ro/cariere/biolog-biochimist-microbiologie/",
@@ -62,14 +62,14 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-09T19:57:30.270Z",
+    "date": "2026-12-10T21:57:22.239Z",
     "status": "scraped",
     "tags": [
-      "microbiologie",
-      "laborator"
+      "microscopie optică",
+      "analiză biologică"
     ],
-    "matchPercentage": 90,
-    "reason": "Rol de biolog/biochimist în microbiologie, relevant pentru lucrul de laborator și analize biologice."
+    "matchPercentage": 85,
+    "reason": "Rol de biolog/biochimist în microbiologie, relevant pentru munca de laborator și analiza probelor biologice."
   },
   {
     "url": "https://www.medlife.ro/cariere/job-apply/14233",
@@ -80,13 +80,13 @@
       "Romania"
     ],
     "salary": null,
-    "date": "2026-12-09T20:02:47.600Z",
+    "date": "2026-12-10T22:00:51.165Z",
     "status": "scraped",
     "tags": [
-      "laborator",
-      "microscopie"
+      "analiză biologică",
+      "microscopie optică"
     ],
-    "matchPercentage": 85,
-    "reason": "Rol de biolog în cadrul unui laborator medical, potrivit competențelor de laborator și analize biologice."
+    "matchPercentage": 80,
+    "reason": "Rol de biolog în mediu medical, potrivit direct competențelor de laborator biologic, nivel nespecificat dar nedirectorat."
   }
 ]
